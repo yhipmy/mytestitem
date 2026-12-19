@@ -1,9 +1,10 @@
 ! Title: Jack custom filters (migrated from uBlock Origin)
-! --- 25img.com 元素隐藏（放宽版，避开 :has 等 Vivaldi 可能不支持的语法）---
-25img.com##.swiper-container[data-url]
-25img.com##.swiper-container
-25img.com##[id^="articleid"]
-25img.com##[id*="articleid"]
-25img.com##[id^="swipercontainer"]
-25img.com##[id*="swipercontainer"]
+! Expires: 1 days
+! --- 25img.com 及其子域名（如 hsck1.25img.com）元素隐藏 ---
+! 结构：div[style] > article#articleidNNNNN > h5#swipercontainerNNNNN.swiper-container[data-url]
+25img.com##h5.swiper-container[data-url]
+25img.com##h5[id^="swipercontainer"]
 25img.com##article[id^="articleid"]
+25img.com##[id^="swipercontainer"]
+25img.com##[id^="articleid"]
+25img.com##.swiper-container[data-url]

@@ -1,7 +1,13 @@
 [Adblock Plus 2.0]
 ! Title: Jack custom filters (migrated from uBlock Origin)
 ! Expires: 1 days
-! --- 25img.com 元素隐藏（Vivaldi 安卓版可能不执行，留作桌面版/其他拦截器用）---
+! --- 网络层（Vivaldi 安卓版生效）：拦第三方脚本/框架去顶部横幅 ---
+*$script,third-party,domain=hsck1.25img.com|25img.com
+*$subdocument,third-party,domain=hsck1.25img.com|25img.com
+||anrscbsm.com^
+||earmuffpostnasalrisotto.com^
+||nmebcuabzji.in^
+! --- 元素隐藏（Vivaldi 安卓版不执行，仅 uBlock/桌面版生效）---
 hsck1.25img.com##h5.swiper-container[data-url]
 hsck1.25img.com##[id^=swipercontainer]
 hsck1.25img.com##article[id^=articleid]
@@ -9,9 +15,6 @@ hsck1.25img.com##body>div[style]:nth-of-type(2)
 25img.com##h5.swiper-container[data-url]
 25img.com##[id^=swipercontainer]
 25img.com##article[id^=articleid]
-! --- 网络层：只拦第三方脚本/框架（横幅靠第三方脚本注入；图片不拦，避免误伤正文图）---
-*$script,third-party,domain=hsck1.25img.com|25img.com
-*$subdocument,third-party,domain=hsck1.25img.com|25img.com
-||anrscbsm.com^
-||earmuffpostnasalrisotto.com^
-||nmebcuabzji.in^
+! 导航栏推广链接（a[href][target][onclick]，共约 9 个）
+hsck1.25img.com##a[href][target][onclick]
+25img.com##a[href][target][onclick]

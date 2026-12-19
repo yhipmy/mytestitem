@@ -1,0 +1,5 @@
+! Title: Jack custom filters (migrated from uBlock Origin)
+25img.com##.swiper-container[data-url]
+25img.com##[id^="articleid"]
+25img.com##[id^="swipercontainer"]
+25img.com##div[style]:has(> article[id^="articleid"])

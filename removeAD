@@ -18,3 +18,6 @@ hsck1.25img.com##body>div[style]:nth-of-type(2)
 ! 导航栏推广链接（a[href][target][onclick]，共约 9 个）
 hsck1.25img.com##a[href][target][onclick]
 25img.com##a[href][target][onclick]
+! --- 知乎手机版顶部 App 引导条（2027-01-01 元素拾取确认）---
+! 只写稳定类名 oia-app-header，不写 css- 哈希类（改版会变）
+zhihu.com##.oia-app-header

@@ -30,9 +30,29 @@ m.douyin.com##img.d-icon
 m.douyin.com##img.follow
 m.douyin.com##p:nth-of-type(3)
 ! --- 南+ South Plus 全部镜像域名（2027-01-01 元素拾取确认）---
-! 顶部横幅广告：藏图片所在的居中容器，整条不留空位
-north-plus.net,south-plus.net,blue-plus.net,white-plus.net,spring-plus.net,summer-plus.net,east-plus.net,snow-plus.net,level-plus.net,soul-plus.net,south-plus.org,imoutolove.me##div.col > div.text-center:has(img.img-fluid)
+! 顶部横幅广告
+north-plus.net##div.text-center > a > img.img-fluid
+south-plus.net##div.text-center > a > img.img-fluid
+blue-plus.net##div.text-center > a > img.img-fluid
+white-plus.net##div.text-center > a > img.img-fluid
+spring-plus.net##div.text-center > a > img.img-fluid
+summer-plus.net##div.text-center > a > img.img-fluid
+east-plus.net##div.text-center > a > img.img-fluid
+snow-plus.net##div.text-center > a > img.img-fluid
+level-plus.net##div.text-center > a > img.img-fluid
+soul-plus.net##div.text-center > a > img.img-fluid
+south-plus.org##div.text-center > a > img.img-fluid
+imoutolove.me##div.text-center > a > img.img-fluid
 ! 帖子列表里的推广链接（拾取时匹配 2 个，限定在 threadlist 内防误伤）
-north-plus.net,south-plus.net,blue-plus.net,white-plus.net,spring-plus.net,summer-plus.net,east-plus.net,snow-plus.net,level-plus.net,soul-plus.net,south-plus.org,imoutolove.me##div.threadlist a[href][onclick]
-
-
+north-plus.net##div.threadlist a[href][onclick]
+south-plus.net##div.threadlist a[href][onclick]
+blue-plus.net##div.threadlist a[href][onclick]
+white-plus.net##div.threadlist a[href][onclick]
+spring-plus.net##div.threadlist a[href][onclick]
+summer-plus.net##div.threadlist a[href][onclick]
+east-plus.net##div.threadlist a[href][onclick]
+snow-plus.net##div.threadlist a[href][onclick]
+level-plus.net##div.threadlist a[href][onclick]
+soul-plus.net##div.threadlist a[href][onclick]
+south-plus.org##div.threadlist a[href][onclick]
+imoutolove.me##div.threadlist a[href][onclick]

@@ -21,3 +21,11 @@ hsck1.25img.com##a[href][target][onclick]
 ! --- 知乎手机版顶部 App 引导条（2027-01-01 元素拾取确认）---
 ! 只写稳定类名 oia-app-header，不写 css- 哈希类（改版会变）
 zhihu.com##.oia-app-header
+! --- 抖音手机版（2027-01-01 从 uBlock 自定义过滤规则整理）---
+m.douyin.com##div.adapt-login-header
+m.douyin.com##div.bottom-btn-con-new
+m.douyin.com##img.avatar_thumb
+m.douyin.com##img.banner-bg
+m.douyin.com##img.d-icon
+m.douyin.com##img.follow
+m.douyin.com##p:nth-of-type(3)

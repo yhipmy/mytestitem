@@ -29,3 +29,10 @@ m.douyin.com##img.banner-bg
 m.douyin.com##img.d-icon
 m.douyin.com##img.follow
 m.douyin.com##p:nth-of-type(3)
+! --- 南+ South Plus（2027-01-01 元素拾取确认）---
+! 顶部横幅广告：藏图片所在的居中容器，整条不留空位
+south-plus.net##div.col > div.text-center:has(img.img-fluid)
+! 帖子列表里的推广链接（拾取时匹配 2 个，限定在 threadlist 内防误伤）
+south-plus.net##div.threadlist a[href][onclick]
+
+
